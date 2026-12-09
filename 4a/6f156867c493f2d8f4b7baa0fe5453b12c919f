@@ -1,0 +1,24 @@
+CODEOWNERS
+  s_cbd1c6f2a2f446::t_9a5550baa42589 2-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a6f156867c493f2d8f4b7baa0fe5453b12c919f",
+  "prompts": {},
+  "humans": {
+    "h_f9a1fd8b720fc4": {
+      "author": "Prateeka-Hegde <phegde@movableink.com>"
+    }
+  },
+  "sessions": {
+    "s_cbd1c6f2a2f446": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "76de3dd5-871f-4b62-afe9-d71caebb8a06",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Prateeka-Hegde <phegde@movableink.com>"
+    }
+  }
+}
